@@ -1,0 +1,242 @@
+{
+  "fixed_parameters": {
+    "parameters": {
+      "num_columns_under_copy_permutation": 124,
+      "num_witness_columns": 0,
+      "num_constant_columns": 4,
+      "max_allowed_constraint_degree": 4
+    },
+    "lookup_parameters": {
+      "UseSpecializedColumnsWithTableIdAsConstant": {
+        "width": 3,
+        "num_repetitions": 47,
+        "share_table_id": true
+      }
+    },
+    "domain_size": 1048576,
+    "total_tables_len": 164608,
+    "public_inputs_locations": [
+      [
+        0,
+        1019661
+      ],
+      [
+        1,
+        1019661
+      ],
+      [
+        2,
+        1019661
+      ],
+      [
+        3,
+        1019661
+      ]
+    ],
+    "extra_constant_polys_for_selectors": 2,
+    "table_ids_column_idxes": [
+      6
+    ],
+    "quotient_degree": 8,
+    "selectors_placement": {
+      "Fork": {
+        "left": {
+          "Fork": {
+            "left": {
+              "Fork": {
+                "left": {
+                  "Fork": {
+                    "left": {
+                      "GateOnly": {
+                        "gate_idx": 1,
+                        "num_constants": 2,
+                        "degree": 3,
+                        "needs_selector": true,
+                        "is_lookup": false
+                      }
+                    },
+                    "right": {
+                      "Fork": {
+                        "left": {
+                          "Fork": {
+                            "left": {
+                              "GateOnly": {
+                                "gate_idx": 6,
+                                "num_constants": 0,
+                                "degree": 2,
+                                "needs_selector": true,
+                                "is_lookup": false
+                              }
+                            },
+                            "right": {
+                              "GateOnly": {
+                                "gate_idx": 4,
+                                "num_constants": 0,
+                                "degree": 0,
+                                "needs_selector": true,
+                                "is_lookup": false
+                              }
+                            }
+                          }
+                        },
+                        "right": {
+                          "GateOnly": {
+                            "gate_idx": 7,
+                            "num_constants": 0,
+                            "degree": 1,
+                            "needs_selector": true,
+                            "is_lookup": false
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "GateOnly": {
+                    "gate_idx": 5,
+                    "num_constants": 0,
+                    "degree": 2,
+                    "needs_selector": true,
+                    "is_lookup": false
+                  }
+                }
+              }
+            },
+            "right": {
+              "GateOnly": {
+                "gate_idx": 3,
+                "num_constants": 1,
+                "degree": 2,
+                "needs_selector": true,
+                "is_lookup": false
+              }
+            }
+          }
+        },
+        "right": {
+          "Fork": {
+            "left": {
+              "GateOnly": {
+                "gate_idx": 2,
+                "num_constants": 4,
+                "degree": 2,
+                "needs_selector": true,
+                "is_lookup": false
+              }
+            },
+            "right": {
+              "GateOnly": {
+                "gate_idx": 0,
+                "num_constants": 4,
+                "degree": 1,
+                "needs_selector": true,
+                "is_lookup": false
+              }
+            }
+          }
+        }
+      }
+    },
+    "fri_lde_factor": 2,
+    "cap_size": 16
+  },
+  "setup_merkle_tree_cap": [
+    [
+      1448606378305849034,
+      11516973221701707588,
+      14098144273507794982,
+      6348835721670089315
+    ],
+    [
+      6881689424342179493,
+      821491933814257107,
+      14540637898799399276,
+      7841543189509102054
+    ],
+    [
+      2516572333746961715,
+      633642857971099339,
+      15860002945662351799,
+      15260912611564138838
+    ],
+    [
+      7009113664872569549,
+      3631990188690789040,
+      2570248169560388735,
+      8080942441327672123
+    ],
+    [
+      7357603432578550347,
+      1594279592652722110,
+      17173624413092099252,
+      11687238118532556144
+    ],
+    [
+      5312413634099895269,
+      12313382168839654584,
+      5702523794010249402,
+      9128116546621144151
+    ],
+    [
+      3455697108545687115,
+      9546610782574988335,
+      5034728272672361997,
+      11964264881852649937
+    ],
+    [
+      5624525969463085297,
+      8676233806683654907,
+      13634239238927202783,
+      5404145486210917076
+    ],
+    [
+      8981863686036486606,
+      5914750728546818791,
+      2695334521555327606,
+      17780697103830219478
+    ],
+    [
+      6838951113861404611,
+      11362348802080898035,
+      16068363287147364540,
+      12457864314374545670
+    ],
+    [
+      2359836840160696370,
+      11536538972234012843,
+      9792071131705574143,
+      8772127745400078588
+    ],
+    [
+      11750890268942564072,
+      15833588973314960865,
+      10622638260515927137,
+      283753330027746766
+    ],
+    [
+      14177168656644408895,
+      1681125515439318276,
+      15505628012443213411,
+      308927540211367053
+    ],
+    [
+      18016130264146161928,
+      16538150634772718688,
+      4492953460755587941,
+      9886297504159483679
+    ],
+    [
+      6519369901576806586,
+      12092590921007066123,
+      2108507733659478506,
+      16822285527336612345
+    ],
+    [
+      6412497899307283296,
+      9404554465767917035,
+      2143898539670338013,
+      16711497530293708523
+    ]
+  ]
+}

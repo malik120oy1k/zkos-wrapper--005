@@ -1,0 +1,260 @@
+{
+  "fixed_parameters": {
+    "parameters": {
+      "num_columns_under_copy_permutation": 52,
+      "num_witness_columns": 78,
+      "num_constant_columns": 4,
+      "max_allowed_constraint_degree": 8
+    },
+    "lookup_parameters": "NoLookup",
+    "domain_size": 65536,
+    "total_tables_len": 0,
+    "public_inputs_locations": [
+      [
+        0,
+        58146
+      ],
+      [
+        1,
+        58146
+      ],
+      [
+        2,
+        58146
+      ],
+      [
+        3,
+        58146
+      ]
+    ],
+    "extra_constant_polys_for_selectors": 4,
+    "table_ids_column_idxes": [],
+    "quotient_degree": 8,
+    "selectors_placement": {
+      "Fork": {
+        "left": {
+          "GateOnly": {
+            "gate_idx": 1,
+            "num_constants": 0,
+            "degree": 7,
+            "needs_selector": true,
+            "is_lookup": false
+          }
+        },
+        "right": {
+          "Fork": {
+            "left": {
+              "Fork": {
+                "left": {
+                  "Fork": {
+                    "left": {
+                      "GateOnly": {
+                        "gate_idx": 4,
+                        "num_constants": 4,
+                        "degree": 3,
+                        "needs_selector": true,
+                        "is_lookup": false
+                      }
+                    },
+                    "right": {
+                      "Fork": {
+                        "left": {
+                          "Fork": {
+                            "left": {
+                              "GateOnly": {
+                                "gate_idx": 2,
+                                "num_constants": 0,
+                                "degree": 2,
+                                "needs_selector": true,
+                                "is_lookup": false
+                              }
+                            },
+                            "right": {
+                              "GateOnly": {
+                                "gate_idx": 6,
+                                "num_constants": 0,
+                                "degree": 2,
+                                "needs_selector": true,
+                                "is_lookup": false
+                              }
+                            }
+                          }
+                        },
+                        "right": {
+                          "Fork": {
+                            "left": {
+                              "GateOnly": {
+                                "gate_idx": 5,
+                                "num_constants": 0,
+                                "degree": 2,
+                                "needs_selector": true,
+                                "is_lookup": false
+                              }
+                            },
+                            "right": {
+                              "GateOnly": {
+                                "gate_idx": 7,
+                                "num_constants": 0,
+                                "degree": 2,
+                                "needs_selector": true,
+                                "is_lookup": false
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "Fork": {
+                    "left": {
+                      "GateOnly": {
+                        "gate_idx": 9,
+                        "num_constants": 4,
+                        "degree": 2,
+                        "needs_selector": true,
+                        "is_lookup": false
+                      }
+                    },
+                    "right": {
+                      "GateOnly": {
+                        "gate_idx": 0,
+                        "num_constants": 4,
+                        "degree": 1,
+                        "needs_selector": true,
+                        "is_lookup": false
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "right": {
+              "Fork": {
+                "left": {
+                  "GateOnly": {
+                    "gate_idx": 3,
+                    "num_constants": 2,
+                    "degree": 3,
+                    "needs_selector": true,
+                    "is_lookup": false
+                  }
+                },
+                "right": {
+                  "GateOnly": {
+                    "gate_idx": 8,
+                    "num_constants": 0,
+                    "degree": 0,
+                    "needs_selector": true,
+                    "is_lookup": false
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "fri_lde_factor": 2,
+    "cap_size": 16
+  },
+  "setup_merkle_tree_cap": [
+    [
+      11903308852553435403,
+      18034863546736519913,
+      11925797613525617728,
+      2273485211963995785
+    ],
+    [
+      8964402225746109458,
+      7038877410230737109,
+      8389694716025250907,
+      629423061231198879
+    ],
+    [
+      13404575985686230837,
+      14251029278442281065,
+      17131248545293209099,
+      451710121295015686
+    ],
+    [
+      7661863868290279646,
+      3185396609224898495,
+      931536793354804046,
+      858049525750086952
+    ],
+    [
+      9345748754657421305,
+      2862817918113083512,
+      13607182367268473141,
+      2320128489627768881
+    ],
+    [
+      13245882059011041983,
+      1001702306839946671,
+      18185204213937586233,
+      2353713880676285606
+    ],
+    [
+      8955024096956409499,
+      9742868330799070066,
+      8967870817784122340,
+      391002872384672246
+    ],
+    [
+      1590140309939748249,
+      7002283338302616673,
+      8604111598682638989,
+      713105321155642144
+    ],
+    [
+      12362714538468915390,
+      17947364536203180396,
+      5755099748948991036,
+      2778092152660053928
+    ],
+    [
+      1848919730269810990,
+      17098843724275500083,
+      12842360692193743379,
+      1752692269375049541
+    ],
+    [
+      1990241870525588383,
+      15960574690861939987,
+      8439673462728069048,
+      1729570404850955868
+    ],
+    [
+      11192003547632970941,
+      16408435420127565022,
+      13025817702429286772,
+      347227545647495144
+    ],
+    [
+      7739354791897337793,
+      1457486655493397066,
+      2321766609012469529,
+      443189468870954415
+    ],
+    [
+      119552283357582200,
+      16402725820842491779,
+      1540808889936390733,
+      455532984328351488
+    ],
+    [
+      4556490892621678459,
+      8460869926256000466,
+      7327027993808231286,
+      138949165633357981
+    ],
+    [
+      16635848328563239077,
+      15538992668399967989,
+      14112892750026402032,
+      2616108978810880694
+    ]
+  ]
+}
